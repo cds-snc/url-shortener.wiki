@@ -1,1 +1,0 @@
-Moving discussion over here. Have at it all!
